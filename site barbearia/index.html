@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Barbearia Premium</title>
+  <meta
+    name="description"
+    content="Barbearia premium com atendimento sofisticado, agendamento organizado e curso presencial."
+  />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Ir para o início">
+        <span class="brand-mark">B</span>
+        <span class="brand-name">Barbearia Premium</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Menu principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#curso">Curso</a>
+        <a href="#agendamento">Agendamento</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#agendamento" class="btn btn-primary header-cta">Agendar</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          type="button"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#servicos">Serviços</a>
+      <a href="#curso">Curso</a>
+      <a href="#agendamento">Agendamento</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato">Contato</a>
+      <a href="#agendamento" class="btn btn-primary">Agendar horário</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="section-label">Barbearia premium</p>
+
+          <h1>
+            Presença, cuidado
+            <span>e estilo com intenção.</span>
+          </h1>
+
+          <p class="hero-description">
+            Uma experiência refinada para quem valoriza imagem, ambiente e atendimento no padrão certo.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#agendamento" class="btn btn-primary">Agendar horário</a>
+            <a href="#curso" class="btn btn-ghost">Ver curso</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1400&q=80"
+              alt="Ambiente sofisticado de barbearia"
+            />
+            <div class="hero-badge">
+              <span>Atendimento com hora marcada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Serviços</p>
+          <h2>O essencial, executado com precisão.</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Corte</h3>
+            <p>Leitura de estilo, acabamento limpo e resultado consistente.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+            <h3>Barba</h3>
+            <p>Modelagem equilibrada para um visual mais alinhado e maduro.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+            <h3>Corte + Barba</h3>
+            <p>Uma experiência completa para quem valoriza presença e praticidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section course" id="curso">
+      <div class="container course-layout reveal">
+        <div class="feature-copy">
+          <p class="section-label">Curso presencial</p>
+          <h2>Formação prática para quem quer evoluir na barbearia.</h2>
+          <p class="section-text">
+            Técnica, atendimento e postura profissional em uma formação pensada para desenvolvimento real.
+          </p>
+
+          <a
+            href="https://wa.me/5514997317936?text=Olá,%20quero%20saber%20mais%20sobre%20o%20curso%20presencial."
+            class="text-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Quero saber mais
+          </a>
+        </div>
+
+        <div class="course-form-card">
+          <h3>Receber informações do curso</h3>
+          <p>Preencha os dados para entrarmos em contato com você.</p>
+
+          <form
+            class="course-form"
+            id="courseForm"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+          >
+            <input type="hidden" name="access_key" value="SEU_ACCESS_KEY_AQUI" />
+            <input type="hidden" name="subject" value="Novo lead - Curso Presencial Barbearia" />
+            <input type="hidden" name="from_name" value="Site Barbearia Premium" />
+            <input type="checkbox" name="botcheck" class="hidden-botcheck" tabindex="-1" autocomplete="off" />
+
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="objetivo">Objetivo</label>
+              <select id="objetivo" name="objetivo" required>
+                <option value="">Selecione</option>
+                <option value="Quero começar do zero">Quero começar do zero</option>
+                <option value="Quero me aperfeiçoar">Quero me aperfeiçoar</option>
+                <option value="Quero saber valores e datas">Quero saber valores e datas</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                placeholder="Conte rapidamente o que você quer saber sobre o curso"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Quero receber informações</button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="agendamento">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <p class="section-label">Agendamento</p>
+          <h2>Uma agenda organizada para uma experiência mais fluida.</h2>
+          <p class="section-text">
+            Estrutura visual pronta para uma integração profissional, mantendo o site limpo, elegante e funcional.
+          </p>
+
+          <a
+            href="https://wa.me/5514997317936?text=Olá,%20quero%20agendar%20um%20horário."
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Solicitar horário
+          </a>
+        </div>
+
+        <div class="booking-panel reveal">
+          <div class="booking-panel-top">
+            <span>Disponibilidade</span>
+            <span class="booking-tag" id="selectedDayLabel">Segunda-feira</span>
+          </div>
+
+          <div class="booking-days" id="bookingDays">
+            <button type="button" class="booking-day is-active" data-day="Segunda-feira" data-times="09:00,10:30,13:00,15:30">Seg</button>
+            <button type="button" class="booking-day" data-day="Terça-feira" data-times="09:00,11:00,14:00,16:30">Ter</button>
+            <button type="button" class="booking-day" data-day="Quarta-feira" data-times="10:00,11:30,14:30,18:00">Qua</button>
+            <button type="button" class="booking-day" data-day="Quinta-feira" data-times="09:30,12:00,15:00,17:30">Qui</button>
+            <button type="button" class="booking-day" data-day="Sexta-feira" data-times="08:30,10:00,13:30,16:00">Sex</button>
+          </div>
+
+          <div class="booking-times" id="bookingTimes">
+            <button type="button" class="booking-time">09:00</button>
+            <button type="button" class="booking-time">10:30</button>
+            <button type="button" class="booking-time">13:00</button>
+            <button type="button" class="booking-time">15:30</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-intro section-small" id="localizacao">
+      <div class="container location-intro-grid">
+        <div class="location-copy reveal">
+          <p class="section-label">Localização</p>
+          <h2>Estamos prontos para te receber.</h2>
+          <p class="section-text">
+            Veja nossa localização no mapa e toque no botão abaixo para abrir a rota direto no Google Maps.
+          </p>
+
+          <div class="location-card">
+            <strong>Endereço</strong>
+            <p>Rua Exemplo, 123 - Centro, Botucatu - SP</p>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Rua+Exemplo+123+Centro+Botucatu+SP"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Como chegar
+          </a>
+        </div>
+
+        <div class="location-review reveal">
+          <h3>Nos avalie no Google</h3>
+          <p>
+            Sua avaliação fortalece nossa reputação e ajuda novos clientes a conhecerem a qualidade do nosso atendimento.
+          </p>
+          <a
+            href="COLE_AQUI_O_LINK_DA_AVALIACAO_GOOGLE"
+            class="btn btn-ghost"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Avaliar agora
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-full" aria-label="Mapa da localização">
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Rua+Exemplo+123+Centro+Botucatu+SP"
+        class="map-full-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Abrir localização no Google Maps"
+      >
+        <iframe
+          src="https://www.google.com/maps?q=Rua+Exemplo+123+Centro+Botucatu+SP&output=embed"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container footer-top">
+      <div class="footer-brand-block">
+        <h3>Barbearia Premium</h3>
+        <p>
+          Atendimento com presença, cuidado e uma experiência pensada para quem valoriza imagem, ambiente e organização.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5514997317936" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://instagram.com/sua_barbearia" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span>Botucatu - SP</span>
+      </div>
+
+      <div class="footer-column">
+        <h4>Navegação</h4>
+        <a href="#servicos">Serviços</a>
+        <a href="#curso">Curso</a>
+        <a href="#agendamento">Agendamento</a>
+        <a href="#localizacao">Localização</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Barbearia Premium. Todos os direitos reservados.</p>
+      <p class="footer-credit">
+        Desenvolvido por
+        <a href="mailto:kleber2003alves@gmail.com">Kleber Alves</a>
+        · Tríade | Agência de Marketing
+      </p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5514997317936?text=Olá,%20quero%20falar%20com%20vocês."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M19.11 17.27c-.27-.14-1.58-.78-1.82-.87-.24-.09-.42-.14-.59.14-.17.27-.68.87-.83 1.05-.15.18-.3.2-.56.07-.27-.14-1.12-.41-2.13-1.31-.79-.7-1.33-1.57-1.49-1.84-.15-.27-.02-.41.12-.55.12-.12.27-.3.41-.45.14-.15.18-.26.27-.44.09-.18.05-.34-.02-.48-.07-.14-.59-1.42-.81-1.94-.21-.5-.43-.43-.59-.44l-.5-.01c-.18 0-.47.07-.72.34-.24.27-.93.91-.93 2.22 0 1.31.95 2.58 1.08 2.75.14.18 1.87 2.86 4.54 4.01.63.27 1.12.43 1.5.55.63.2 1.21.17 1.67.1.51-.08 1.58-.64 1.8-1.26.22-.62.22-1.16.15-1.27-.06-.11-.24-.18-.5-.32Z" fill="currentColor"/>
+      <path d="M16.03 3.2C8.97 3.2 3.25 8.89 3.25 15.92c0 2.25.59 4.46 1.71 6.41L3.2 28.8l6.63-1.73a12.83 12.83 0 0 0 6.2 1.58h.01c7.06 0 12.78-5.69 12.78-12.73 0-3.41-1.33-6.61-3.76-9.01A12.76 12.76 0 0 0 16.03 3.2Zm0 23.31h-.01a10.7 10.7 0 0 1-5.45-1.49l-.39-.23-3.94 1.03 1.05-3.84-.25-.39a10.58 10.58 0 0 1-1.64-5.66c0-5.9 4.83-10.7 10.76-10.7 2.87 0 5.56 1.11 7.58 3.12a10.6 10.6 0 0 1 3.15 7.56c0 5.91-4.83 10.71-10.76 10.71Z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
